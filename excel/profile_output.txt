@@ -1,0 +1,122 @@
+le.py'
+=== SHAPE ===
+(10000, 8)
+
+=== COLUMNS ===
+['Transaction ID', 'Item', 'Quantity', 'Price Per Unit', 'Total Spent', 'Payment Method', 'Location', 'Transaction Date']
+
+=== NULL VALUES PER COLUMN ===
+Transaction ID         0
+Item                 333
+Quantity             138
+Price Per Unit       179
+Total Spent          173
+Payment Method      2579
+Location            3265
+Transaction Date     159
+dtype: int64
+
+=== BLANK OR WHITESPACE-ONLY VALUES PER COLUMN ===
+Transaction ID         0
+Item                 333
+Quantity             138
+Price Per Unit       179
+Total Spent          173
+Payment Method      2579
+Location            3265
+Transaction Date     159
+dtype: int64
+
+=== EXACT DUPLICATE ROWS ===
+0
+
+=== DUPLICATE FIRST-COLUMN IDS ===
+0
+
+=== VALUE COUNTS FOR LOW-CARDINALITY COLUMNS ===
+
+--- Item ---
+Item
+Juice       1171
+Coffee      1165
+Salad       1148
+Cake        1139
+Sandwich    1131
+Smoothie    1096
+Cookie      1092
+Tea         1089
+UNKNOWN      344
+NaN          333
+ERROR        292
+Name: count, dtype: int64
+
+--- Quantity ---
+Quantity
+5          2013
+2          1974
+4          1863
+3          1849
+1          1822
+UNKNOWN     171
+ERROR       170
+NaN         138
+Name: count, dtype: int64
+
+--- Price Per Unit ---
+Price Per Unit
+3.0        2429
+4.0        2331
+2.0        1227
+5.0        1204
+1.0        1143
+1.5        1133
+ERROR       190
+NaN         179
+UNKNOWN     164
+Name: count, dtype: int64
+
+--- Total Spent ---
+Total Spent
+6.0        979
+12.0       939
+3.0        930
+4.0        923
+20.0       746
+15.0       734
+8.0        677
+10.0       524
+2.0        497
+9.0        479
+5.0        468
+16.0       444
+25.0       259
+7.5        237
+1.0        232
+4.5        225
+1.5        205
+NaN        173
+UNKNOWN    165
+ERROR      164
+Name: count, dtype: int64
+
+--- Payment Method ---
+Payment Method
+NaN               2579
+Digital Wallet    2291
+Credit Card       2273
+Cash              2258
+ERROR              306
+UNKNOWN            293
+Name: count, dtype: int64
+
+--- Location ---
+Location
+NaN         3265
+Takeaway    3022
+In-store    3017
+ERROR        358
+UNKNOWN      338
+Name: count, dtype: int64
+
+=== ROWS CONTAINING 'ERROR' OR 'UNKNOWN' ===
+2845
